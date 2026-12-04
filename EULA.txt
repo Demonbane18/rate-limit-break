@@ -1,0 +1,127 @@
+Rate Limit Break: Player licence
+
+These terms are between you and John Paul Fusin and Jonathan Fusin Jr.
+("we"), the makers of Rate Limit Break. By installing or playing the game,
+you agree to them. The terms of the store you bought from, such as itch.io,
+also apply to your purchase, including its refund rules.
+
+Your licence
+
+When you buy Rate Limit Break, we grant you a personal, non-exclusive,
+non-transferable licence to install and play the game on computers you own
+or control. You get a licence to use the game. You do not buy ownership of
+the game or its assets.
+
+You may not:
+- redistribute, resell, rent or share the game or its download;
+- extract, copy or reuse its art, music, sound, writing or code outside the
+  game;
+- remove or change its copyright or licence notices.
+
+These limits do not take away rights you have under applicable law, your
+store's terms or the separate licences in THIRD-PARTY-NOTICES.txt. Those
+licences govern the components they cover.
+
+Videos, streams and screenshots
+
+You may stream the game and share videos and screenshots of it, including
+monetized ones. Please name the game. This does not let you sell the game's
+assets on their own.
+
+What the game does on your Mac
+
+The game stores its saves and settings on your Mac, in
+~/Library/Application Support/vibe-rpg-idle and ~/.vibe-rpg-idle. At launch
+it installs a small hook script in ~/.vibe-rpg-idle that your coding agents
+can call.
+
+The game asks before reading agent logs. If you allow it, it reads new lines
+of local Claude Code, Codex and OMP logs for token counts and model names,
+so the game can turn your work into in-game rewards. Settings > Privacy turns
+this off. Agents you connect send session details, such as event kinds,
+session names and plan usage, to a local inbox on your Mac. Watching Claude
+Code or Codex session files is a separate choice, off by default. The game
+never keeps your prompts or message text.
+
+When you turn on an agent in Settings > Integrations, or choose Repair, the
+game adds its own hooks to that agent's settings file, after backing up the
+file. Turning it off removes only the game's hooks. Open at login, if you
+turn it on, adds a launch item for the game.
+
+If you allow notifications, macOS shows the game's alerts. They name a
+session the way the game does, never a file or a prompt.
+
+All of this stays on your Mac until you delete it. We do not receive it, and
+the game does not send it anywhere. To remove it, turn off each agent in
+Settings > Integrations and turn off Open at login, then delete the game and
+the two folders above.
+
+The game goes online only when you press Check for updates. It then asks
+itch.io which version is current, so itch.io receives that request, with
+your IP address, under its own privacy policy. If a newer version exists,
+the game opens your itch.io library page in your browser. Links you click
+also open in your browser.
+
+You may ask us about your data at the address below. If you live in the
+Philippines, you may also complain to the National Privacy Commission.
+
+Contact: fusin.johnpaul@gmail.com
+
+Plan usage and Fuel
+
+The plan usage, reset times, token counts and costs the game shows come from
+your agents and their logs. They can be late, incomplete or wrong. Do not
+rely on them for billing or account decisions; check your provider instead.
+
+Other companies' products
+
+Claude, Claude Code, Codex, OMP, Gemini, Copilot, Cursor and the other names
+the game mentions belong to their owners. Rate Limit Break works with these
+tools but is not made, endorsed or sponsored by their owners.
+
+Updates
+
+These terms apply to updates unless an update comes with new terms. If it
+does, we will show them before you install it. You choose when to install
+an update.
+
+If something goes wrong
+
+The game should work as described on its store page. If it does not, contact
+us and we will try to fix it. You also keep every right the law where you
+live gives you, such as repair, replacement, a price reduction or a refund
+for a game that is faulty or not as described. Nothing in these terms takes
+away a right or a remedy you cannot waive by law.
+
+Beyond what we describe and what the law requires, we make no other promises
+about the game. In particular, we do not promise that play will never be
+interrupted or that the game will be free of every error.
+
+We are responsible for losses caused by our breach of these terms that were
+foreseeable when you bought the game. We are not responsible for losses that
+were not foreseeable. Keep backups of your own work and files; the game only
+reads your agent logs and does not change them. Nothing in these terms
+limits our liability for fraud, bad faith, gross negligence or anything else
+the law does not allow us to limit.
+
+Ending this licence
+
+If you seriously breach these terms and, where it can be put right, do not
+put it right after we tell you, we may end this licence. When it ends, stop
+using the game and delete your copies. This does not end rights you have
+under your store's terms, third-party licences or applicable law. You may
+stop using the game at any time.
+
+Governing law
+
+Philippine law governs this licence. If you are a consumer, this choice does
+not take away any protection you cannot waive under the law that would
+otherwise apply, including the law of the country where you usually live.
+
+Other terms
+
+If a court finds part of these terms invalid, the rest still applies. These
+terms, together with your store's terms and the licences in
+THIRD-PARTY-NOTICES.txt, are the whole agreement about the game.
+
+Copyright (c) 2026 John Paul Fusin and Jonathan Fusin Jr. All rights reserved.

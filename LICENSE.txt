@@ -1,0 +1,5 @@
+Copyright (c) 2026 John Paul Fusin and Jonathan Fusin Jr. All rights reserved.
+
+Rate Limit Break is commercial software. It is licensed, not sold, under the
+player terms in EULA.txt. Third-party components keep their own licences,
+listed in THIRD-PARTY-NOTICES.txt.
