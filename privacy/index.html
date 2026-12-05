@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy | Rate Limit Break</title>
   <meta name="description" content="What Rate Limit Break reads on your Mac and when it goes online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://demonbane18.github.io/rate-limit-break/privacy/">
+  <meta property="og:title" content="Privacy | Rate Limit Break">
+  <meta property="og:description" content="What Rate Limit Break reads on your Mac and when it goes online.">
+  <meta property="og:image" content="https://demonbane18.github.io/rate-limit-break/assets/cover-1260x1000.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,13 +23,16 @@
           <a href="../licence/">Licence</a>
           <a href="../privacy/" aria-current="page">Privacy</a>
           <a href="../support/">Support</a>
-          <a class="store" href="https://demonbane18.itch.io/rate-limit-break">Buy on itch.io</a>
+          <span class="availability">Coming soon to itch.io for $2.99 USD</span>
       </nav>
     </div>
   </header>
   <main id="main" class="wrap document">
 <h1>Privacy</h1>
-<p>Gameplay stays local on your Mac. The game asks before it reads any agent log, keeps only token counts and model names, and never records prompts, code, paths or session text. It goes online only when you press Check for updates.</p>
+<p>The game asks before reading agent logs. If you allow it, it reads new lines of local Claude Code, Codex and OMP logs for token counts and model names, so the game can turn your work into in-game rewards. Settings &gt; Privacy turns this off.</p>
+<p>Agents you connect send session details, such as event kinds, session names and plan usage, to a local inbox on your Mac. Watching Claude Code or Codex session files is a separate choice, off by default. The game never keeps your prompts or message text.</p>
+<p>All of this stays on your Mac until you delete it. We do not receive it, and the game does not send it anywhere.</p>
+<p>The game goes online only when you press Check for updates. It then asks itch.io which version is current, so itch.io receives that request, with your IP address, under its own privacy policy.</p>
 <p>For details about agent logs, hooks and data removal, read <a href="../licence/#what-the-game-does-on-your-mac">What the game does on your Mac</a> in the player licence.</p>
   </main>
   <footer>
