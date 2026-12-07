@@ -75,9 +75,9 @@ rely on them for billing or account decisions; check your provider instead.
 
 Other companies' products
 
-Claude, Claude Code, Codex, OMP, Gemini, Copilot, Cursor and the other names
-the game mentions belong to their owners. Rate Limit Break works with these
-tools but is not made, endorsed or sponsored by their owners.
+Claude, Claude Code, Codex, OMP, Gemini, Copilot, Grok Build and the other
+names the game mentions belong to their owners. Rate Limit Break works with
+these tools but is not made, endorsed or sponsored by their owners.
 
 Updates
 
